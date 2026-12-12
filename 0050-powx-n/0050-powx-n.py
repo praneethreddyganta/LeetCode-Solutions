@@ -1,13 +1,15 @@
 class Solution:
     def myPow(self, x: float, n: int) -> float:
-        #GPT Helped
-        ans=1.0
-        negative=n<0
-        n=abs(n)
-        while n>0:
-            if n%2==1:
-                ans*=x
-            x*=x
-            n=n//2
-        return 1/ans if negative else ans
+        #Re did but still took gpt's help
+        if n==0:
+            return 1
+        if n<0:
+            return 1/self.myPow(x,-n)
+        half=self.myPow(x,n//2)
+        if n%2==0:
+            return half*half
+        else:
+            return x*half*half
+
+        
         
