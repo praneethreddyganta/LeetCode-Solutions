@@ -87,6 +87,7 @@
 | [0013-roman-to-integer](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
@@ -225,6 +226,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3612-process-string-with-special-operations-i](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/3612-process-string-with-special-operations-i) |
@@ -332,6 +334,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/praneethreddyganta/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
