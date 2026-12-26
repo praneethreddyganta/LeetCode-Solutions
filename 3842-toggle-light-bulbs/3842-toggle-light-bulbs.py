@@ -1,10 +1,11 @@
 class Solution:
     def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:
-        from collections import Counter
-        f=Counter(bulbs)
-        l=[]
-        unique=sorted(set(bulbs))
-        for bulb in unique:
-            if f[bulb]%2==1:
-                l.append(bulb)
-        return l
+        #leetcode and GPT given approach.I did with brute force
+        state=[False]*101
+        for bulb in bulbs:
+            state[bulb]=not state[bulb]
+        res=[]
+        for i in range(1,101):
+            if state[i]:
+                res.append(i)
+        return res
